@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Verbinding maken met Duco Ventilatie",
+        "description": "Voer het IP-adres in van uw Duco Communicatieprint.",
+        "data": {
+          "host": "IP-adres"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbinding mislukt. Controleer het IP-adres.",
+      "unknown": "Onverwachte fout opgetreden."
+    },
+    "abort": {
+      "already_configured": "Apparaat is al geconfigureerd."
+    }
+  }
+}

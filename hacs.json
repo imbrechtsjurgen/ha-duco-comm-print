@@ -1,0 +1,8 @@
+{
+  "name": "Duco Ventilation",
+  "description": "Integration for Duco DucoBox Focus with Communication Print",
+  "render_readme": true,
+  "homeassistant": "2023.1.0",
+  "domains": ["sensor", "select", "button", "number"],
+  "iot_class": "local_polling"
+}

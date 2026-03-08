@@ -1,0 +1,12 @@
+{
+  "domain": "duco_ventilation",
+  "name": "Duco Ventilation",
+  "version": "1.0.0",
+  "documentation": "https://github.com/yourusername/duco_ventilation",
+  "issue_tracker": "https://github.com/yourusername/duco_ventilation/issues",
+  "dependencies": [],
+  "codeowners": [],
+  "requirements": [],
+  "iot_class": "local_polling",
+  "config_flow": true
+}
